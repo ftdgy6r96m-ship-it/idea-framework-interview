@@ -1,0 +1,5 @@
+name: "idea_framework_interview"
+title: "Idea Framework Interview（粗想法框架追问）"
+description: "Turn a rough idea such as 我要做网页 into a numbered framework, then keep asking focused follow-up questions round after round until the need is fully understood with no material unknowns, and only then converge on a confirmed brief before building. Use when the user gives a vague goal or asks to 先列框架问我 or 一直追问, and stop only when they say 直接做, 够了开始吧, or 你定就行."
+category: "Work and knowledge"
+include_in_prompt: true
